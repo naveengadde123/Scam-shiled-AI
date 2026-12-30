@@ -1,0 +1,15 @@
+Accuracy: 97.58%
+
+              precision    recall  f1-score   support
+
+  Legitimate       0.99      0.98      0.99       904
+        Spam       0.88      0.94      0.91       128
+
+    accuracy                           0.98      1032
+   macro avg       0.93      0.96      0.95      1032
+weighted avg       0.98      0.98      0.98      1032
+
+
+Confusion Matrix:
+[[887  17]
+ [  8 120]]
